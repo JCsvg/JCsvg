@@ -15,12 +15,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake-dark.svg?color_snake=#00E436&color_dots=#1D2B53,#7E2553,#FF004D,#FFA300,#FFEC27
             dist/snake-light.svg?color_snake=#008751&color_dots=#FFF1E8,#FFCCAA,#FFA300,#FF004D,#7E2553
+      - name: Tirar a barra de baixo
+        run: sudo python3 .github/scripts/tirar_barra.py dist/snake-dark.svg dist/snake-light.svg
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
