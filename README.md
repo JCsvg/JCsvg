@@ -4,17 +4,17 @@
 
 # <img src="assets/heroi-acena.svg" height="33" alt=""> <samp>Olá, eu sou o João Carlos (JC)</samp>
 
-<samp>Sou desenvolvedor full stack e estou no último semestre de Ciência da Computação na Universidade Estadual de Londrina (UEL). Faço aplicações web e mobile, do banco de dados à tela que o usuário vê. Passei no mestrado da UEL para 2027, na linha de pesquisa Metodologias e Técnicas de Computação, onde vou continuar a pesquisa do meu TCC sobre diretrizes de IHC para jogos de RPG. Fui presidente da Codifica, a empresa júnior da UEL, de 2023 a 2025. E também faço uns jogos aí.</samp>
+<samp>Sou desenvolvedor full stack e mestrando em Ciência da Computação na Universidade Estadual de Londrina (UEL). Construo aplicações web e mobile, do banco de dados à tela que o usuário vê. Antes do mestrado, fiz estágio de desenvolvimento no Departamento de Computação da UEL e fui presidente da Codifica, a empresa júnior da UEL, de 2023 a 2025.</samp>
 
 ## <img src="assets/moeda.svg" height="24" alt=""> <samp>Atualmente</samp>
 
-- <img src="assets/espada.svg" height="18" alt=""> <samp>Estágio no Departamento de Computação da UEL, num ambiente virtual de aprendizagem para servidores municipais, do banco de dados às telas em React/TypeScript.</samp>
-- <img src="assets/pocao.svg" height="18" alt=""> <samp>PET Computação & Design da UEL desde 2024. Participei do desenvolvimento do MOBIcode, app em Flutter de mobilidade urbana para Londrina.</samp>
+- <img src="assets/espada.svg" height="18" alt=""> <samp>Mestrado em Ciência da Computação na UEL, na linha Metodologias e Técnicas de Computação. Continuo a pesquisa do TCC sobre diretrizes de IHC para jogos de RPG e trabalho na aplicação delas.</samp>
+- <img src="assets/pocao.svg" height="18" alt=""> <samp>Colaborador do PET Computação & Design da UEL, onde fui membro de 2024 a 2026 e participei do desenvolvimento do MOBIcode, app em Flutter de mobilidade urbana para Londrina.</samp>
 
 ## <img src="assets/bau.svg" height="24" alt=""> <samp>Tecnologias</samp>
 
 <p align="center">
-  <img src="assets/stack.svg" width="520" alt="Python, C, C++, PHP, TypeScript, Dart, Flutter, Laravel, React, PostgreSQL, MySQL, Docker, Git, Linux">
+  <img src="assets/stack.svg" width="520" alt="TypeScript, JavaScript, Python, Dart, React, Flutter, Vite, Tailwind, PostgreSQL, Docker, MySQL, Git, Bash, Linux">
 </p>
 
 ## <img src="assets/carta.svg" height="24" alt=""> <samp>Contato</samp>
