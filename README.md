@@ -21,7 +21,7 @@
 
 <p align="center">
   <a href="https://jcsvg.github.io/portfolio-dev/"><img src="assets/btn-portfolio.svg" height="48" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-carlos-09700719b/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/jcsvg/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
   <a href="https://busca-cv-lattes.cnpq.br/curriculo/8933955749860918"><img src="assets/btn-lattes.svg" height="48" alt="Lattes"></a>
 </p>
 
